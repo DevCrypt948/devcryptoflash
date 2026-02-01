@@ -1,2 +1,0 @@
-# devcryptoflash
-flash minter
